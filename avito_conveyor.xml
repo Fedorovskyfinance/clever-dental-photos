@@ -1801,13 +1801,14 @@ CLEVER DENTAL — совместимые стоматологические ко
     <Id>CLEVER-CV-MU-OSSTEM-DENTIUM</Id>
     <Category>Оборудование для бизнеса</Category>
     <GoodsType>Медицинское</GoodsType>
-    <GoodsSubType>Стоматология</GoodsSubType>
+    <GoodsSubType>Другое</GoodsSubType>
     <Condition>Новое</Condition>
     <Address>Москва, Софийская наб., 34</Address>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <NDS>Без НДС</NDS>
     <Country>Россия</Country>
     <Availability>В наличии</Availability>
+    <TNVED>9021 29 000 9</TNVED>
     <OKPD2>32.50.22.130</OKPD2>
     <NoDocuments>Подтверждаю</NoDocuments>
     <Delivery>
@@ -1862,6 +1863,7 @@ CLEVER DENTAL — совместимые стоматологические ко
     <NDS>Без НДС</NDS>
     <Country>Россия</Country>
     <Availability>В наличии</Availability>
+    <TNVED>9021 29 000 9</TNVED>
     <OKPD2>32.50.22.130</OKPD2>
     <NoDocuments>Подтверждаю</NoDocuments>
     <Delivery>
