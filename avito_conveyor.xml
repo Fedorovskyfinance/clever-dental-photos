@@ -3,8 +3,8 @@
 <Ad>
   <Id>CLEVER-MAGNET-GINGIVA-MSK</Id>
   <Title>Формирователи десны Osstem Dentium Nobel Straumann MegaGen</Title>
-  <Description>
-ФОРМИРОВАТЕЛИ ДЕСНЫ ВСЕ СИСТЕМЫ — 480 руб. (акционная цена на декабрь для клиентов с Авито: 384 руб. за шт. от 1 шт., скидка 20%).
+  <Description>Цена: 480 руб. за шт. от 1 шт.
+ФОРМИРОВАТЕЛИ ДЕСНЫ ВСЕ СИСТЕМЫ
 Совместимые компоненты для имплантологии. Винт в комплекте. СДЭК 1-3 дня. 150+ клиник.
 
 ДОСТУПНЫ ПОД ВСЕ СИСТЕМЫ (наличие уточню за 5 минут):
@@ -27,7 +27,7 @@
 
 ПРИМЕНЕНИЕ:
 формирование десневого профиля после установки имплантов
-Акция на декабрь: скидка 20% от 1 шт. (384 руб/шт) для клиентов с Авито
+
 
 150+ КЛИНИК РАБОТАЮТ С НАМИ
 5 000+ компонентов поставлено по всей России с 2024 года.
@@ -41,9 +41,18 @@
 Гарантия замены при несоответствии посадки.
 
 Напишите систему импланта и нужный размер — подберу за 5 минут.
-CLEVER DENTAL — совместимые компоненты для имплантологии
-  </Description>
+CLEVER DENTAL — совместимые компоненты для имплантологии</Description>
   <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
   <Category>Оборудование для бизнеса</Category>
   <GoodsType>Медицинское</GoodsType>
   <Country>Россия</Country>
@@ -61,7 +70,8 @@ CLEVER DENTAL — совместимые компоненты для импла�
 <Ad>
     <Id>CLEVER-GEO-DENTIUM-KRD</Id>
     <Title>Мультиюнит Dentium Superline угловой прямой МЮ</Title>
-    <Description>Акционная цена на декабрь (от 1 шт., скидка 20%): угловые мультиюниты 15°/30° — 1 752 руб. за шт., прямые 0° — 872 руб. за шт.
+    <Description>Цена: 2 190 руб. за шт. от 1 шт.
+Угловые мультиюниты 15°/30° — 2 190 руб. за шт., прямые 0° — 1 090 руб. за шт.
 
 Компонент, который сел с первого раза — без люфта на платформе, без переделки.
 
@@ -73,7 +83,17 @@ CLEVER DENTAL — совместимые компоненты для импла�
 — Весь протокол одним заказом: мультиюниты, ti-base, трансферы, скан-боди, формирователи
 
 Абатмент / multi-unit / МЮ для протетики и имплантологии. Напишите систему, угол и высоту десны — за 5 минут подберу под ваш кейс в г. Краснодар и назову цену.</Description>
-    <Price>1752</Price>
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
     <Category>Оборудование для бизнеса</Category>
     <GoodsType>Медицинское</GoodsType>
     <GoodsSubType>Стоматология</GoodsSubType>
@@ -90,7 +110,8 @@ CLEVER DENTAL — совместимые компоненты для импла�
 <Ad>
     <Id>CLEVER-GEO-MEGAGEN-MSK</Id>
     <Title>Мультиюнит MegaGen AnyRidge AnyOne угловой 17</Title>
-    <Description>Акционная цена на декабрь (от 1 шт., скидка 20%): угловой мультиюнит MegaGen AnyRidge 17° — 2 240 руб. за шт., MegaGen AnyOne 17° — 1 352 руб. за шт.
+    <Description>Цена: 2 800 руб. за шт. от 1 шт.
+MegaGen AnyRidge 17° — 2 800 руб. за шт., MegaGen AnyOne 17° — 2 190 руб. за шт.
 
 Мультиюнит под MegaGen AnyRidge/AnyOne — пассивная посадка с первой примерки.
 
@@ -102,7 +123,17 @@ CLEVER DENTAL — совместимые компоненты для импла�
 — Весь протокол одним заказом: мультиюниты, ti-base, трансферы, скан-боди, формирователи
 
 Абатмент / multi-unit / МЮ для протетики и имплантологии. Напишите систему, угол и высоту десны — за 5 минут подберу под ваш кейс в г. Москва и назову цену.</Description>
-    <Price>2240</Price>
+    <Price>2800</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
     <Category>Оборудование для бизнеса</Category>
     <GoodsType>Медицинское</GoodsType>
     <GoodsSubType>Стоматология</GoodsSubType>
@@ -119,7 +150,8 @@ CLEVER DENTAL — совместимые компоненты для импла�
 <Ad>
   <Id>CLEVER-CV-B011-NEW-GS30-C</Id>
   <Title>Мультиюнит Osstem GS угловой 30° — Regular и Mini</Title>
-  <Description><![CDATA[Мультиюнит угловой 30° CLEVER DENTAL, совместимый с Osstem GS (Осстем GS). Исполнения Regular и Mini. Акционная цена на декабрь: 1 752 ₽ за один компонент от 1 шт. (скидка 20%).
+  <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Мультиюнит угловой 30° CLEVER DENTAL, совместимый с Osstem GS (Осстем GS). Исполнения Regular и Mini.
 
 Мультиюнит (multi-unit, MUA) используют при винтовой фиксации протеза, в том числе в протоколах All-on-4 / All-on-6. Угол и высоту выбирает врач по плану лечения. Мы сверим выбранное исполнение с артикулом.
 
@@ -149,7 +181,17 @@ Mini:
 Пришлите в чат артикул либо фото маркировки и количество, а для отправки добавьте город. Проверим запрос и подтвердим наличие выбранной позиции, прежде чем оформлять заказ.
 
 CLEVER DENTAL: совместимые компоненты. Название Osstem GS обозначает систему совместимости.]]></Description>
-  <Price>1752</Price>
+  <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
   <Category>Оборудование для бизнеса</Category>
   <GoodsType>Медицинское</GoodsType>
   <GoodsSubType>Стоматология</GoodsSubType>
@@ -488,8 +530,19 @@ SAB5555L — H5,5 мм
   <Ad>
     <Id>CLEVER-CV-SA33-19OCT-MACRO-DENTIUM-OSSTEM</Id>
     <Title>Мультиюниты для Dentium и Osstem — прямые, угловые</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Мультиюниты для Dentium SuperLine и Osstem TS / GS: прямые 0° и угловые 30°. Совместимые компоненты для стоматологических клиник и зуботехнических лабораторий. Подготовим расчёт по вашей спецификации с артикулами, высотами и количеством по каждой позиции.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Мультиюниты для Dentium SuperLine и Osstem TS / GS: прямые 0° и угловые 30°. Совместимые компоненты для стоматологических клиник и зуботехнических лабораторий. Подготовим расчёт по вашей спецификации с артикулами, высотами и количеством по каждой позиции.
 
 Нужен один мультиюнит или несколько исполнений для комплектации заказа? Пришлите список в чат Авито. Можно отправить таблицу, готовую спецификацию или фото маркировки упаковки. Сверим обозначения и соберём расчёт по строкам, чтобы было понятно, какая деталь, в каком количестве и по какой цене входит в заказ.
 
@@ -559,7 +612,7 @@ GS30MAM4850 — H5 мм
 
 ЦЕНА И КОМПЛЕКТНОСТЬ
 
-Акционная цена на декабрь (от 1 шт., скидка 20%): угловой мультиюнит 30° — 1 752 ₽, прямой 0° — 872 ₽. В том числе:
+Угловой мультиюнит 30° — 2 190 руб., прямой 0° — 1 090 руб. В том числе:
 • SAB4510L — Dentium SuperLine, 0°, H1 мм;
 • TSMA5010 — Osstem TS, Regular, 0°, H1 мм.
 
@@ -582,8 +635,7 @@ GS30MAM4850 — H5 мм
 
 CLEVER DENTAL — совместимые стоматологические компоненты. Названия Dentium и Osstem указаны для обозначения систем совместимости.
 
-Напишите в чат артикулы и количество — начнём с расчёта вашей спецификации.
-]]></Description>
+Напишите в чат артикулы и количество — начнём с расчёта вашей спецификации.]]></Description>
     <Category>Оборудование для бизнеса</Category>
     <GoodsType>Медицинское</GoodsType>
     <GoodsSubType>Стоматология</GoodsSubType>
@@ -615,8 +667,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Straumann угловые 17 и 30</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 1 752 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Мультиюнит угловой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -639,7 +701,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-MU-ANG/01_detail_495fbfe6.jpg"/>
@@ -670,8 +732,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Dentium под имплант</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки под имплант для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -693,7 +765,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-TR-OPEN-IMPL/01_detail_7461511c.jpg"/>
@@ -724,8 +796,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Straumann на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки на мультиюнит для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -746,7 +828,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-TR-OPEN-MU/01_detail_18aa1755.jpg"/>
@@ -777,8 +859,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Straumann под имплант</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки под имплант для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -799,7 +891,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-TR-OPEN-IMPL/01_detail_231830d0.jpg"/>
@@ -830,8 +922,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Nobel Biocare прямые для имплантов</Title>
-    <Price>872</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 872 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Мультиюнит прямой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -853,7 +955,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-MU-STR/01_detail_b3871110.jpg"/>
@@ -884,8 +986,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Титановые основы Ti-Base Osstem на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Титановая основа Ti-Base на мультиюнит для стоматологии: ортопедический компонент (титановое основание, Ti-Base) на дентальные импланты Osstem (Осстем / Остем), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -906,7 +1018,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-OSSTEM-TIBASE-MU/01_detail_685794e1.jpg"/>
@@ -937,8 +1049,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Титановые основы Ti-Base Dentium на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Титановая основа Ti-Base на мультиюнит для стоматологии: ортопедический компонент (титановое основание, Ti-Base) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -959,7 +1081,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-TIBASE-MU/01_detail_2ad84dfa.jpg"/>
@@ -990,8 +1112,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Dentium на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки на мультиюнит для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1012,7 +1144,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-TR-OPEN-MU/01_detail_dee337fa.jpg"/>
@@ -1043,8 +1175,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Формирователи десны Straumann для имплантов</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Формирователь десны для стоматологии: ортопедический компонент (формирователь десны, заживляющий абатмент) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1067,7 +1209,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-GF/01_detail_023b80c6.jpg"/>
@@ -1098,8 +1240,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Straumann на мультиюнит</Title>
-    <Price>464</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 464 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>580</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 580 руб. за шт. от 1 шт.
 Аналог импланта на мультиюнит для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1120,7 +1272,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-ANALOG-MU/01_detail_43967fa4.jpg"/>
@@ -1151,8 +1303,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Абатменты прямые Osstem для имплантов</Title>
-    <Price>760</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 760 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>950</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 950 руб. за шт. от 1 шт.
 Абатмент прямой для стоматологии: ортопедический компонент (титановый абатмент, ортопедический абатмент) на дентальные импланты Osstem (Осстем / Остем), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1174,7 +1336,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-OSSTEM-AB-STR/01_detail_21334b56.jpg"/>
@@ -1205,8 +1367,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Абатменты угловые Osstem 17 для имплантов</Title>
-    <Price>760</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 760 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>950</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 950 руб. за шт. от 1 шт.
 Абатмент угловой для стоматологии: ортопедический компонент (угловой абатмент, ортопедический абатмент) на дентальные импланты Osstem (Осстем / Остем), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1229,7 +1401,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-OSSTEM-AB-ANG/01_detail_cb48e910.jpg"/>
@@ -1260,8 +1432,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы закрытой ложки Osstem для имплантов</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер закрытой ложки для стоматологии: ортопедический компонент (слепочный трансфер закрытой ложки, оттиск) на дентальные импланты Osstem (Осстем / Остем), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1283,7 +1465,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-OSSTEM-TR-CLOSED/01_detail_f9c6604c.jpg"/>
@@ -1314,8 +1496,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Абатменты прямые Dentium Superline для имплантов</Title>
-    <Price>760</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 760 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>950</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 950 руб. за шт. от 1 шт.
 Абатмент прямой для стоматологии: ортопедический компонент (титановый абатмент, ортопедический абатмент) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1337,7 +1529,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-AB-STR/01_detail_fb002421.jpg"/>
@@ -1368,8 +1560,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Абатменты угловые Dentium Superline 15 и 25</Title>
-    <Price>760</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 760 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>950</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 950 руб. за шт. от 1 шт.
 Абатмент угловой для стоматологии: ортопедический компонент (угловой абатмент, ортопедический абатмент) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1392,7 +1594,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-AB-ANG/01_detail_e4b78ca3.jpg"/>
@@ -1423,8 +1625,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы закрытой ложки Dentium под имплант</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер закрытой ложки под имплант для стоматологии: ортопедический компонент (слепочный трансфер закрытой ложки, оттиск) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1446,7 +1658,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-TR-CLOSED-IMPL/01_detail_5f155dd7.jpg"/>
@@ -1476,8 +1688,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Osstem 17 и 30 угловые на импланты</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 1 752 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Мультиюнит угловой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Osstem (Осстем / Остем), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1500,7 +1722,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Mini / Regular GS / TS, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-MU26-OSSTEM-ANG/01_detail_9714cb30.jpg"/>
@@ -1530,8 +1752,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Dentium 15 и 30 угловые на импланты</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 1 752 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Мультиюнит угловой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1554,7 +1786,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-MU26-DENTIUM-ANG/01_detail_005175b0.jpg"/>
@@ -1585,8 +1817,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Adin прямые для имплантов</Title>
-    <Price>872</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 872 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Мультиюнит прямой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1608,7 +1850,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-MU-STR/01_detail_de1923d8.jpg"/>
@@ -1639,8 +1881,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты Adin угловые 17 и 30 для имплантов</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 1 752 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Мультиюнит угловой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1663,7 +1915,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-MU-ANG/01_detail_b00fb0d4.jpg"/>
@@ -1694,8 +1946,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Временные абатменты Dentium на мультиюнит</Title>
-    <Price>680</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 680 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>850</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 850 руб. за шт. от 1 шт.
 Временный абатмент на мультиюнит для стоматологии: ортопедический компонент (временный цилиндр, провизорный абатмент) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1716,7 +1978,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-TEMP-MU/01_detail_dbd4ca30.jpg"/>
@@ -1747,8 +2009,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюниты MegaGen прямые для имплантов</Title>
-    <Price>872</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 872 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Мультиюнит прямой для стоматологии: ортопедический компонент (мульти-юнит, абатмент) на дентальные импланты MegaGen (Мегаджен / AnyOne / AnyRidge), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1768,7 +2040,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-MEGAGEN-MU-STR/01_detail_7899997a.jpg"/>
@@ -1799,8 +2071,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Straumann под имплант</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Аналог импланта под имплант для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1821,7 +2103,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-ANALOG-IMPL/01_detail_7b4c47b0.jpg"/>
@@ -1852,8 +2134,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Титановые основы Ti-Base Straumann для имплантов</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Титановая основа Ti-Base для стоматологии: ортопедический компонент (титановое основание, Ti-Base) на дентальные импланты Straumann (Штрауман / Страуман), допуск посадки < 20 мкм, винт в комплекте, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1872,7 +2164,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NC / RC, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-STRAUMANN-TIBASE/01_detail_80c6b4f3.jpg"/>
@@ -1903,8 +2195,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Формирователи десны MegaGen для имплантов</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Формирователь десны для стоматологии: ортопедический компонент (формирователь десны, заживляющий абатмент) на дентальные импланты MegaGen (Мегаджен / AnyOne / AnyRidge), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1926,7 +2228,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-MEGAGEN-GF/01_detail_5f34b863.jpg"/>
@@ -1957,8 +2259,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные MegaGen на мультиюнит</Title>
-    <Price>464</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 464 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>580</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 580 руб. за шт. от 1 шт.
 Аналог импланта на мультиюнит для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты MegaGen (Мегаджен / AnyOne / AnyRidge), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -1977,7 +2289,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-MEGAGEN-ANALOG-MU/01_detail_3febbf2c.jpg"/>
@@ -2008,8 +2320,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные MegaGen под имплант</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Аналог импланта под имплант для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты MegaGen (Мегаджен / AnyOne / AnyRidge), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2030,7 +2352,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: AnyOne / AnyRidge, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-MEGAGEN-ANALOG-IMPL/01_detail_b2d2fe94.jpg"/>
@@ -2061,8 +2383,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Формирователи десны Nobel Biocare для имплантов</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Формирователь десны для стоматологии: ортопедический компонент (формирователь десны, заживляющий абатмент) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2084,7 +2416,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-GF/01_detail_3a5b1967.jpg"/>
@@ -2115,8 +2447,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Nobel на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки на мультиюнит для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2135,7 +2477,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-TR-OPEN-MU/01_detail_198e9e50.jpg"/>
@@ -2166,8 +2508,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Nobel Biocare под имплант</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки под имплант для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2189,7 +2541,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-TR-OPEN-IMPL/01_detail_f11f6cdd.jpg"/>
@@ -2220,8 +2572,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Nobel Biocare на мультиюнит</Title>
-    <Price>464</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 464 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>580</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 580 руб. за шт. от 1 шт.
 Аналог импланта на мультиюнит для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2242,7 +2604,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-ANALOG-MU/01_detail_fa3ace7b.jpg"/>
@@ -2273,8 +2635,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Nobel Biocare под имплант</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Аналог импланта под имплант для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Nobel Biocare (Нобель Биокер), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2295,7 +2667,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NP / RP, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NOBEL-ANALOG-IMPL/01_detail_8de1b594.jpg"/>
@@ -2326,8 +2698,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Формирователи десны Adin для имплантов</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Формирователь десны для стоматологии: ортопедический компонент (формирователь десны, заживляющий абатмент) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2350,7 +2732,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-GF/01_detail_4317ebdc.jpg"/>
@@ -2381,8 +2763,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Adin на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки на мультиюнит для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2403,7 +2795,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-TR-OPEN-MU/01_detail_c5d76ae5.jpg"/>
@@ -2434,8 +2826,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Трансферы открытой ложки Adin под имплант</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Трансфер открытой ложки под имплант для стоматологии: ортопедический компонент (слепочный трансфер, оттиск) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2457,7 +2859,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-TR-OPEN-IMPL/01_detail_2145d405.jpg"/>
@@ -2488,8 +2890,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Adin на мультиюнит</Title>
-    <Price>464</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 464 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>580</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 580 руб. за шт. от 1 шт.
 Аналог импланта на мультиюнит для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2510,7 +2922,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-ANALOG-MU/01_detail_d59dbd26.jpg"/>
@@ -2541,8 +2953,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные Adin под имплант</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Аналог импланта под имплант для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты Adin (Адин / Touareg / CloseFit), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2563,7 +2985,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Touareg / CloseFit, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-ADIN-ANALOG-IMPL/01_detail_62d134d0.jpg"/>
@@ -2594,8 +3016,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Формирователи десны NeoBiotech для имплантов</Title>
-    <Price>384</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 384 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Формирователь десны для стоматологии: ортопедический компонент (формирователь десны, заживляющий абатмент) на дентальные импланты NeoBiotech (НеоБиотек / NEO IS-II / IS-III), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2617,7 +3049,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NeoBiotech IS-II / IS-III, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NeoBiotech IS-II / IS-III, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NEO-GF/01_detail_d2a6c818.jpg"/>
@@ -2648,8 +3080,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Аналоги лабораторные NeoBiotech на мультиюнит</Title>
-    <Price>464</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 464 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>580</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 580 руб. за шт. от 1 шт.
 Аналог импланта на мультиюнит для стоматологии: ортопедический компонент (лабораторный аналог импланта) на дентальные импланты NeoBiotech (НеоБиотек / NEO IS-II / IS-III), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2670,7 +3112,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NeoBiotech IS-II / IS-III, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: NeoBiotech IS-II / IS-III, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-NEO-ANALOG-MU/01_detail_6c16249f.jpg"/>
@@ -2701,8 +3143,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Защитные колпачки Osstem на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Защитный колпачок на мультиюнит Osstem (Осстем / Остем) для стоматологической имплантологии.
 Под заказ. Платформы мультиюнита 4.0 / 4.8 / 5.0 мм.
 Примеры OEM-артикулов линейки: SSHC400, SSHC480, SSHC500.
@@ -2740,8 +3192,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Защитные колпачки Dentium Superline на мультиюнит</Title>
-    <Price>704</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 704 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Защитный колпачок на мультиюнит Dentium Superline (Дентиум Суперлайн / Имплантиум) для стоматологической имплантологии.
 Под заказ. Платформы мультиюнита 4.5 / 5.5 мм.
 Примеры OEM-артикулов линейки: SCC 45 T, SCC 55 T.
@@ -2779,8 +3241,18 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Сканбоди Dentium Superline под имплант</Title>
-    <Price>960</Price>
-    <Description><![CDATA[Акционная цена на декабрь: 960 руб. за шт. от 1 шт. (скидка 20%).
+    <Price>1200</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 200 руб. за шт. от 1 шт.
 Сканбоди под имплант для стоматологии: ортопедический компонент (скан-маркер, scanbody, цифровой оттиск) на дентальные импланты Dentium Superline (Дентиум Суперлайн / Имплантиум), допуск посадки < 20 мкм, гарантия замены.
 Напишите в чат систему или пришлите фото упаковки, подберем точные артикулы и рассчитаем заказ за 5 минут.
 
@@ -2800,7 +3272,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 - Авито Доставка (ПВЗ, курьер, постамат), отправка СДЭК по всей России, курьер по Москве
 - Работаем с ИП, клиниками и лабораториями, выставляем счет без НДС и закрывающие документы
 
-Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы не потерять акционную цену и быстро вернуться к расчету.]]></Description>
+Для быстрого подбора пришлите фото маркировки, упаковки или список от врача (платформа: Superline, высота десны G/H, диаметр и количество). Добавьте объявление в Избранное, чтобы быстро вернуться к расчету.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/CLEVER-CV-Q-DENTIUM-SCAN-IMPL/01_detail_ee9fec05.jpg"/>
