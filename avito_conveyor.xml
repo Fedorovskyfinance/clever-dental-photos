@@ -3302,8 +3302,19 @@ CLEVER DENTAL — совместимые стоматологические ко
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюнит Dentium SuperLine 15° D4,5 GH3</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за угловой мультиюнит CLEVER для Dentium SuperLine, 15°, Ø 4,5 мм, GH 3 мм. Заказ от 1 шт.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER для Dentium SuperLine, 15°, Ø 4,5 мм, GH 3 мм. Заказ от 1 шт.
 Совместимый ортопедический компонент для стоматологических имплантов Дентиум. Артикул для сверки — ASA45153018H.
 
 Если в заявке указано «Дентиум, 15°, высота 3 мм», проверьте ещё диаметр. С такой высотой выпускают две модели — 4,5 и 5,5 мм. У них разные артикулы. В этом объявлении цена указана за модель 4,5 мм с фиксирующим винтом.
@@ -3322,7 +3333,7 @@ CLEVER DENTAL — совместимые стоматологические ко
 
 GH — высота десневой части. На первом фото — угловой мультиюнит с винтом, на втором — профиль модели 15°. На четвёртом снимке для сравнения показаны два угла, 15° и 30°. На фото 7 и 8 показаны защитный колпачок и титановое основание. Они продаются отдельно. В заказе ориентируйтесь на артикул.
 
-Цена со скидкой 20% действует для новых клиентов с Авито до 31 декабря 2026 года. Это продукция CLEVER DENTAL, совместимая с Dentium. Инструмент в стоимость не входит.
+Это продукция CLEVER DENTAL, совместимая с Dentium. Инструмент в стоимость не входит.
 
 Клиникам и лабораториям подготовим счёт без НДС. Если в работе несколько позиций, пришлите спецификацию целиком. Мультиюниты, трансферы, аналоги и титановые основания распишем по строкам с ценой и количеством.
 
@@ -3361,8 +3372,19 @@ GH — высота десневой части. На первом фото — 
       <Option>Постамат</Option>
     </Delivery>
     <Title>Прямой мультиюнит Osstem TS Mini 0° GH2</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за прямой мультиюнит CLEVER для Osstem TS Mini, 0°, GH 2 мм. Заказ от 1 шт.
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
+Прямой мультиюнит CLEVER для Osstem TS Mini, 0°, GH 2 мм. Заказ от 1 шт.
 Артикул TSMA5020M. Совместимый ортопедический компонент для стоматологических имплантов Осстем серии TS. Диаметр мультиюнита 4,8 мм.
 
 Как отличить Mini от Regular
@@ -3380,7 +3402,7 @@ GH — высота десневой части. На первом фото — 
 
 На макрофото показаны образцы прямой линейки Osstem TS, вид сверху и соединение со стороны импланта. На шестом фото слева показана Mini, справа — Regular. На фото 7 и 8 показаны защитный колпачок и титановое основание. Они продаются отдельно. В цену входит один мультиюнит Mini высотой 2 мм с винтом. Держатель и дополнительные компоненты оплачиваются отдельно.
 
-Мультиюнит марки CLEVER DENTAL. Osstem обозначает систему совместимости. Для новых клиентов с Авито до 31 декабря 2026 года действует скидка 20%, она уже учтена в цене.
+Мультиюнит марки CLEVER DENTAL. Osstem обозначает систему совместимости.
 
 Для заказа напишите в чат, например «Mini, 2 мм, 6 шт., Москва». Если нужны разные высоты, укажите количество для каждой. Подготовим расчёт и счёт без НДС. Согласуем дату самовывоза в Москве или отправки Авито Доставкой в ваш город.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
@@ -3417,8 +3439,19 @@ GH — высота десневой части. На первом фото — 
       <Option>Постамат</Option>
     </Delivery>
     <Title>Мультиюнит для Osstem TS Regular прямой 0° GH1</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за мультиюнит CLEVER для Osstem TS Regular, прямой 0°, GH 1 мм. Заказ от 1 шт.
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
+Мультиюнит CLEVER для Osstem TS Regular, прямой 0°, GH 1 мм. Заказ от 1 шт.
 Для стоматологических имплантов Осстем TS с платформой Regular. Артикул TSMA5010, диаметр мультиюнита 4,8 мм, высота десневой части 1 мм.
 
 В этой карточке представлено самое низкое исполнение прямой линейки Regular. Если вы комплектуете заказ на несколько высот, их можно указать в одной заявке. Для каждой позиции мы сверим артикул и количество, чтобы клинике и лаборатории было удобно проверить счёт.
@@ -3439,7 +3472,7 @@ GH — высота десневой части. На первом фото — 
 
 Один прямой мультиюнит CLEVER DENTAL с винтом, исполнение TSMA5010. На фото показаны образцы совместимых ортопедических компонентов для Osstem TS. На шестом фото слева показана Mini, справа — Regular. На фото 7 и 8 показаны защитный колпачок и титановое основание. Они продаются отдельно. Держатель на макроснимках в комплект не входит. Трансферы, аналоги, сканбоди и титановые основания на уровне мультиюнита рассчитаем отдельно по вашей спецификации.
 
-Цена в объявлении уже учитывает скидку 20% для новых клиентов с Авито до 31 декабря 2026 года.
+
 
 Самовывоз в Москве или Авито Доставка. Для расчёта пришлите город и список, например «Regular, 1 мм — 4 шт., 2 мм — 2 шт.». В ответ отправим стоимость по каждой позиции, общую сумму и срок отправки. Для организаций выставим счёт без НДС.]]></Description>
     <VideoFileURL><![CDATA[https://raw.githubusercontent.com/Fedorovskyfinance/clever-dental-photos/main/conveyor/video/clever_production_tornos_keyence_20s_f46ab1c6.mp4]]></VideoFileURL>
@@ -3469,10 +3502,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 15° Ø4,5 GH 1 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 15°, Ø4,5 мм, GH 1 мм. Код для заказа — ASA45151018H.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 15°, Ø4,5 мм, GH 1 мм. Код для заказа — ASA45151018H.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Если в заявке стоит «Дентиум 15°, единичка», проверьте, что 1 мм указан именно в графе GH. У этой модели диаметр 4,5 мм, а 1 мм — высота десневой части. Для того же угла есть исполнения выше. Здесь продаётся вариант GH 1 мм.
 
@@ -3528,10 +3572,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Угловой мультиюнит Dentium 30° Ø4,5 GH 2 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 30°, Ø4,5 мм, GH 2 мм. Код для заказа — ASA45302018H.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 30°, Ø4,5 мм, GH 2 мм. Код для заказа — ASA45302018H.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Ответ на вопрос с обложки — А. Слева показан угол 15°, справа под буквой Б — 30°. Эта карточка для правого варианта с высотой десневой части 2 мм. Для заказа можно просто скопировать код ASA45302018H.
 
@@ -3587,10 +3642,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium 15° GH 4 мм с винтом</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 15°, Ø4,5 мм, GH 4 мм. Код для заказа — ASA45154018H.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Dentium SuperLine (Дентиум Суперлайн), 15°, Ø4,5 мм, GH 4 мм. Код для заказа — ASA45154018H.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Винт с первого фото входит в цену. Если лаборатория прислала заявку «Дентиум 15°, четвёрка с винтом», сверьте ещё диаметр. Здесь 4 мм — высота десневой части, диаметр — 4,5 мм. Винт, которым фиксируют конструкцию сверху, заказывают отдельно.
 
@@ -3646,10 +3712,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem GS Regular 30° GH 4 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Osstem GS Regular (Осстем), 30°, Ø4,8 мм, GH 4 мм. Код для заказа — GS30MAS4840.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Osstem GS Regular (Осстем), 30°, Ø4,8 мм, GH 4 мм. Код для заказа — GS30MAS4840.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Для заявки «Осстем 30°, высота 4» важна ещё одна строка — платформа. Здесь Regular (Регуляр). У Mini с теми же углом и высотой другой код. Для сверки ищите в спецификации GS30MAS4840.
 
@@ -3705,10 +3782,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Угловой мультиюнит Osstem GS Mini 17° GH 2 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Osstem GS Mini (Осстем), 17°, Ø4,8 мм, GH 2 мм. Код для заказа — GS17MAM4820.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Osstem GS Mini (Осстем), 17°, Ø4,8 мм, GH 2 мм. Код для заказа — GS17MAM4820.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Слева на первом фото — 17° (А), справа — 30° (Б). Цена указана за один мультиюнит 17° на платформу Mini (Мини) с высотой десневой части 2 мм. На втором фото есть все параметры, чтобы переслать их в отдел закупок.
 
@@ -3764,10 +3852,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem GS Mini 30° GH 5 мм с винтом</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Osstem GS Mini (Осстем), 30°, Ø4,8 мм, GH 5 мм. Код для заказа — GS30MAM4850.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Osstem GS Mini (Осстем), 30°, Ø4,8 мм, GH 5 мм. Код для заказа — GS30MAM4850.
 
-1 752 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 Эта позиция для заявки «Осстем Мини, 30 градусов, пятёрка». Пять миллиметров — высота десневой части GH. Диаметр компонента 4,8 мм. На обложке виден фиксирующий винт в сборе. Его стоимость уже входит в цену.
 
@@ -3823,10 +3922,21 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Straumann BL RC 30° 4 мм с винтом</Title>
-    <Price>1512</Price>
-    <Description><![CDATA[Угловой мультиюнит CLEVER DENTAL для Straumann BL RC (Штрауман), 30°, GH 4 мм. Код для заказа — TI2-4.0MM30°.
+    <Price>1890</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 890 руб. за шт. от 1 шт.
+Угловой мультиюнит CLEVER DENTAL для Straumann BL RC (Штрауман), 30°, GH 4 мм. Код для заказа — TI2-4.0MM30°.
 
-1 512 ₽ за один мультиюнит с фиксирующим винтом. Цена со скидкой 20% для новых клиентов с Авито до 31 декабря 2026 года. Заказ от одной штуки.
+Фиксирующий винт входит в комплект.
 
 На первом фото слева угловой абатмент, справа его фиксирующий винт. За указанную цену вы получаете обе детали. Позиция рассчитана на платформу Regular CrossFit (RC) системы Straumann Bone Level. Для запроса «Штрауман, 30 градусов» обязательно сверьте обозначение RC и высоту 4 мм.
 
@@ -3885,8 +3995,19 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem GS Mini 30° GH 3 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за мультиюнит с винтом, от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Винт входит в комплект.
 Угловой абатмент CLEVER DENTAL для стоматологических имплантов Osstem GS Mini (Осстем), 30°, Ø4,8 мм, GH 3 мм. Код для заказа — GS30MAM4830.
 
 В этой карточке — Mini (Мини). При угле 30° и высоте 3 мм у платформы Regular другой артикул. Если в заявке клиники написано только «Осстем 30 градусов», проверьте маркировку платформы на этикетке импланта. На втором фото — код и размеры для сверки.
@@ -3942,8 +4063,19 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 30° GH 4 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за мультиюнит с винтом, от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
+Винт входит в комплект.
 Угловой абатмент CLEVER DENTAL для стоматологических имплантов Dentium SuperLine (Дентиум), 30°, Ø4,5 мм, GH 4 мм. Код для заказа — ASA45304018H.
 
 Слева на обложке под буквой А — 15°, справа под буквой Б — 30°. Цена указана за правый вариант с высотой десневой части 4 мм. У модели с тем же углом и высотой 2 мм код отличается. Для сверки перешлите второй кадр ортопеду или технику.
@@ -3999,8 +4131,19 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Straumann BL RC 30° GH 3 мм</Title>
-    <Price>1512</Price>
-    <Description><![CDATA[1 512 ₽ за мультиюнит с винтом, от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>1890</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 890 руб. за шт. от 1 шт.
+Винт входит в комплект.
 Угловой абатмент CLEVER DENTAL для стоматологических имплантов Straumann BL RC (Штрауман), 30°, GH 3 мм. Код для заказа — TI2-3.0MM30°.
 
 Да, винт справа на обложке входит в стоимость. Для этой позиции важны три параметра — соединение Regular CrossFit (RC), угол 30° и высота 3 мм. Если в спецификации «Штрауман» указана другая платформа, сначала сверим её по маркировке.
@@ -4056,8 +4199,18 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 30° Ø4,5 GH 1 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Угловой мультиюнит CLEVER DENTAL для имплантов Dentium SuperLine (Дентиум Суперлайн). Угол 30°, диаметр 4,5 мм, высота десневой части GH 1 мм.
 Код для заказа — ASA45301018H.
 
@@ -4103,8 +4256,18 @@ GH — высота десневой части. На первом фото — 
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Прямой мультиюнит Osstem TS Mini 0° GH 3 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Прямой мультиюнит CLEVER DENTAL для имплантов Osstem TS Mini (Осстем ТС Мини), угол 0°, высота десневой части GH 3 мм. В стоимость входит один прямой мультиюнит TS Mini. Держатель на фото показан отдельно и в цену не входит.
 Код для заказа — TSMA5030M.
 
@@ -4151,8 +4314,18 @@ Mini обозначает платформу импланта. Высоту ук
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Straumann BL RC 17° GH 3 мм с винтом</Title>
-    <Price>1512</Price>
-    <Description><![CDATA[1 512 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31 декабря 2026 года.
+    <Price>1890</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 890 руб. за шт. от 1 шт.
 Угловой мультиюнит CLEVER DENTAL для имплантов Straumann Bone Level RC (Штрауман Бон Левел), угол 17°, высота десневой части GH 3 мм. Цена за один абатмент с фиксирующим винтом.
 Код для заказа — TI2-3.0MM17°.
 
@@ -4199,8 +4372,18 @@ RC означает Regular CrossFit. Для заявки на Straumann BL пр
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Угловой мультиюнит Osstem GS Mini 17° GH 3 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито по 31.12.2026 включительно.
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Мультиюнит CLEVER DENTAL для имплантов Osstem GS Mini (Осстем Джи Эс Мини). В цену входит один угловой абатмент с фиксирующим винтом.
 Код для заказа — GS17MAM4830.
 
@@ -4246,8 +4429,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Прямой мультиюнит Dentium SuperLine 4,5 GH 1,5 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито по 31.12.2026 включительно.
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Прямой мультиюнит CLEVER DENTAL для имплантов Dentium SuperLine (Дентиум Суперлайн), угол 0°. Цена указана за один прямой абатмент модели 4,5 с высотой десневой части 1,5 мм.
 Код для заказа — SAB4515L.
 
@@ -4293,8 +4486,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem TS Regular прямой 0° GH 2 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито по 31.12.2026 включительно.
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Прямой мультиюнит CLEVER DENTAL для имплантов Osstem TS Regular (Осстем ТС Регуляр). Угол 0°, высота десневой части GH 2 мм. В цену входит один прямой абатмент Regular.
 Код для заказа — TSMA5020.
 
@@ -4341,9 +4544,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Формирователь десны Osstem TS Regular 5×5 мм</Title>
-    <Price>384</Price>
-    <Description><![CDATA[384 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 Нужен «формик» 5 на 5 для Осстем? Первая пятёрка обозначает диаметр 5 мм, вторая — высоту 5 мм. Осталось сверить букву R на этикетке. Это Regular.
 
 Формирователь десны CLEVER DENTAL для стоматологических имплантов Osstem TS Regular. В каталоге эта деталь называется Healing Abutment. Цена указана за один титановый формирователь TS 5×5 мм. Инструмент в комплект не входит.
@@ -4386,9 +4598,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Защитный колпачок Osstem US R Ø4,8 мм H8 мм</Title>
-    <Price>704</Price>
-    <Description><![CDATA[704 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>880</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 880 руб. за шт. от 1 шт.
 Под зонтом — высокий защитный колпачок Osstem US R. Если на корпусе указано 4.8-8.0, после дефиса указана высота. Здесь диаметр 4,8 мм и высота 8 мм.
 
 Защитный колпачок CLEVER DENTAL для Osstem US R (Осстем). В каталоге этот компонент для стоматологической имплантологии обозначен как Protective Cap. Цена за один металлический колпачок. Мультиюнит, имплант и инструмент в комплект не входят.
@@ -4432,9 +4653,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Формирователь десны Dentium SuperLine 4,5×5 мм</Title>
-    <Price>384</Price>
-    <Description><![CDATA[384 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>480</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 480 руб. за шт. от 1 шт.
 На обложке высота 5 мм. Почему в спецификации рядом с ней стоит ещё и 3 мм? У этого формирователя Dentium SuperLine в каталоге две графы. H — высота 5 мм, G/H — высота десневой части 3 мм. Диаметр 4,5 мм.
 
 Формирователь десны CLEVER DENTAL для стоматологических имплантов Dentium SuperLine (Дентиум Суперлайн). Цена за один титановый заживляющий абатмент Healing Abutment указанного размера. Инструмент приобретается отдельно.
@@ -4477,9 +4707,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Straumann BL RC 0° Ø4,6 GH 2,5 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 В числе 2,5 важна запятая. Это высота десневой части GH в миллиметрах. Диаметр у этой модели другой — 4,6 мм. В артикуле оба размера записаны через точку.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Straumann Bone Level с соединением RC (Regular CrossFit). Угол 0°. В цену входит один абатмент Multi-Unit для BL RC высотой 2,5 мм.
@@ -4521,9 +4760,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem GS Regular 17° GH 4 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 17° в тени — это наклон головки мультиюнита. Высоту здесь указывают отдельно. У этой модели GH 4 мм, платформа GS Regular.
 
 Угловой абатмент Multi-Unit CLEVER DENTAL для стоматологических имплантов Osstem GS (Осстем). Цена за один мультиюнит 17° с фиксирующим винтом.
@@ -4565,9 +4813,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 30° Ø4,5 GH 3 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 В красном углу ринга — мультиюнит 30°. В его коде рядом стоят два числа 30. Первое обозначает угол, второе соответствует высоте десневой части 3,0 мм.
 
 Угловой мультиюнит CLEVER DENTAL для стоматологических имплантов Dentium SuperLine (Дентиум Суперлайн). Диаметр 4,5 мм, GH 3 мм. В комплект входит один абатмент Multi-Unit с фиксирующим винтом.
@@ -4609,9 +4866,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem TS Regular 0° GH 4 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 «Прямой эфир» на обложке подсказывает угол мультиюнита — 0°. Вторая цифра в заявке, 4 мм, означает высоту десневой части GH.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Osstem TS Regular (Осстем). В цену входит один абатмент Multi-Unit с высотой шейки 4 мм. Защитный колпачок и инструмент приобретаются отдельно.
@@ -4653,9 +4919,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 5,5 0° GH 1,5 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 «Мне бы пошире» — подсказка к числу на бирке. 5,5 обозначает модель SuperLine. Высота десневой части у этого мультиюнита всего 1,5 мм.
 
 Прямой абатмент Multi-Unit CLEVER DENTAL для стоматологических имплантов Dentium SuperLine (Дентиум Суперлайн). Угол 0°. Цена за один мультиюнит модели 5,5 с высотой шейки GH 1,5 мм. Инструмент и защитный колпачок в цену не входят.
@@ -4697,9 +4972,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Угловой мультиюнит Osstem GS Regular 17° GH 2 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 «Ваш выход, 17°» — на сцене мультиюнит с наклоном головки 17°. У этой позиции платформа Regular и высота десневой части GH 2 мм.
 
 Угловой абатмент Multi-Unit CLEVER DENTAL для стоматологических имплантов Osstem GS (Осстем). Диаметр 4,8 мм. В цену входит один мультиюнит с фиксирующим винтом. Инструмент и защитный колпачок приобретаются отдельно.
@@ -4741,9 +5025,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Dentium SuperLine 5,5 0° GH 3,5 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Что под водой? На обложке под водой скрыта резьба. А 3,5 мм на буйке обозначают только высоту десневой части GH. Длина всего мультиюнита больше.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Dentium SuperLine (Дентиум Суперлайн). Модель 5,5, угол 0°. В цену входит один абатмент Multi-Unit с высотой шейки 3,5 мм. Инструмент и защитный колпачок продаются отдельно.
@@ -4788,9 +5081,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem GS Mini 30° GH 4 мм с винтом</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 «Мини на максималках» вырос над Токио. В маркировке Osstem GS слово Mini обозначает платформу импланта. Угол у этого мультиюнита 30°, высота десневой части GH 4 мм.
 
 Угловой мультиюнит CLEVER DENTAL для стоматологических имплантов Osstem GS Mini (Осстем). В цену входит один абатмент Multi-Unit с фиксирующим винтом. Инструмент и защитный колпачок приобретаются отдельно.
@@ -4834,9 +5136,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Прямой мультиюнит Osstem TS Mini 0° GH 1 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Ростом в 1 мм? Рядом с шахматным королём мультиюнит кажется крошечным. Один миллиметр здесь означает высоту десневой части GH. На втором фото этот участок отмечен скобкой.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Osstem TS Mini (Осстем ТС Мини). Угол 0°, высота шейки 1 мм. Цена за один абатмент Multi-Unit. Защитный колпачок и инструмент заказывают отдельно.
@@ -4881,9 +5192,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Угловой мультиюнит Osstem GS Regular 17° GH 3 мм</Title>
-    <Price>1752</Price>
-    <Description><![CDATA[1 752 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>2190</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 2 190 руб. за шт. от 1 шт.
 Горизонт завален? У мультиюнита наклонена головка. Её ось отклонена на 17° от оси основания. На шестом фото обе оси отмечены пунктиром. Цифра 3 мм в заявке обозначает высоту десневой части GH.
 
 Угловой мультиюнит CLEVER DENTAL для стоматологических имплантов Osstem GS (Осстем), платформа Regular, Ø4,8 мм. В цену входят один абатмент Multi-Unit и фиксирующий винт.
@@ -4928,9 +5248,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Straumann BL RC 0° Ø4,6 GH 1 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 «RC, ты согласна?» Две буквы в коробочке подсказывают, какое соединение искать на этикетке импланта. RC означает Regular CrossFit. У этой модели высота десневой части GH 1 мм.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Straumann Bone Level (Штрауман BL RC). Угол 0°, диаметр 4,6 мм. Цена указана за один абатмент Multi-Unit. Коробочка на обложке служит реквизитом. Инструмент и защитный колпачок заказывают отдельно.
@@ -4972,9 +5301,18 @@ Mini обозначает платформу. Если в заявке указ�
     <ListingFee>Package</ListingFee>
     <AdStatus>Free</AdStatus>
     <Title>Мультиюнит Osstem TS Regular 0° GH 5 мм</Title>
-    <Price>872</Price>
-    <Description><![CDATA[872 ₽ за шт. от 1 шт. Скидка 20% для новых клиентов с Авито до 31.12.2026 включительно.
-
+    <Price>1090</Price>
+    <WholesaleType>Да</WholesaleType>
+    <WholesaleMinOrderType>От количества</WholesaleMinOrderType>
+    <WholesaleMinOrderCount>1</WholesaleMinOrderCount>
+    <WholesaleDiscountLadderType>Зависит от количества</WholesaleDiscountLadderType>
+    <DiscountLadderList>
+      <DiscountLadderStep>
+        <WholesaleLadderCountDiscount>10</WholesaleLadderCountDiscount>
+        <WholesaleLadderDiscount>20</WholesaleLadderDiscount>
+      </DiscountLadderStep>
+    </DiscountLadderList>
+    <Description><![CDATA[Цена: 1 090 руб. за шт. от 1 шт.
 Пять миллиметров славы достались шейке мультиюнита. Римская V на обложке обозначает высоту десневой части GH 5 мм. Полная длина детали с резьбой больше.
 
 Прямой мультиюнит CLEVER DENTAL для стоматологических имплантов Osstem TS (Осстем ТС), платформа Regular. Угол 0°, диаметр 4,8 мм. В цену входит один абатмент Multi-Unit высотой GH 5 мм. Колпачок и инструмент приобретаются отдельно.
